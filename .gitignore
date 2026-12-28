@@ -1,0 +1,9 @@
+# Abaikan folder dataset gambar
+dataset_raw/
+dataset_split/
+*.zip
+
+# Abaikan file environment & cache Python
+.venv/
+__pycache__/
+*.pyc
