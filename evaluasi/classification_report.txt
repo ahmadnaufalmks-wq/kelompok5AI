@@ -1,0 +1,17 @@
+Test Loss: 0.1126
+Test Accuracy: 0.9630
+
+              precision    recall  f1-score   support
+
+  FreshApple     0.9538    1.0000    0.9764        62
+ FreshBanana     1.0000    0.9841    0.9920        63
+ FreshCarrot     0.9219    0.9516    0.9365        62
+ FreshTomato     0.9677    0.9836    0.9756        61
+ RottenApple     0.9500    0.9500    0.9500        60
+RottenBanana     0.9833    1.0000    0.9916        59
+RottenCarrot     0.9444    0.8793    0.9107        58
+RottenTomato     0.9831    0.9508    0.9667        61
+
+    accuracy                         0.9630       486
+   macro avg     0.9630    0.9624    0.9624       486
+weighted avg     0.9631    0.9630    0.9628       486
